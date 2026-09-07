@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="bn" data-lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#C2185B">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Amar Babu (আমার বাবু) — Account &amp; Data Deletion / অ্যাকাউন্ট ও ডেটা মুছে ফেলার অধিকার.">
+  <title>Account Deletion — আমার বাবু (Amar Babu)</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👶</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #C2185B;
+      --primary-dark: #880E4F;
+      --primary-surface: #FFF0F5;
+      --secondary: #9B8EC4;
+      --secondary-surface: #F0EBFF;
+      --text-primary: #4A0020;
+      --text-secondary: #AD1457;
+      --text-light: #999999;
+      --border: rgba(255, 182, 193, 0.35);
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; font-family: 'Noto Sans Bengali', 'Segoe UI', system-ui, sans-serif;
+      color: var(--text-primary); line-height: 1.7; font-size: 14px;
+      background: linear-gradient(135deg, #FFF0F5 0%, #FFF8FF 50%, #F0F4FF 100%);
+      background-attachment: fixed; min-height: 100vh;
+    }
+    [data-lang="bn"] .en { display: none !important; }
+    [data-lang="en"] .bn { display: none !important; }
+
+    .page { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+
+    .header { display: flex; align-items: center; gap: 12px; padding: 8px 4px 16px; flex-wrap: wrap; }
+    .header-text { flex: 1 1 200px; min-width: 0; }
+    .header h1 { margin: 0; font-size: 20px; font-weight: 800; color: var(--primary-dark); line-height: 1.4; }
+    .header .subtitle { margin: 2px 0 0; font-size: 12px; color: var(--text-secondary); font-weight: 600; }
+
+    .lang-toggle { display: inline-flex; padding: 3px; gap: 2px; background: var(--secondary-surface); border-radius: 10px; }
+    .lang-toggle button {
+      border: none; cursor: pointer; font-family: inherit; font-size: 10px; font-weight: 700;
+      padding: 5px 10px; border-radius: 8px; background: transparent; color: var(--text-light);
+    }
+    .lang-toggle button.active { background: var(--secondary); color: #fff; }
+
+    .card {
+      background: #fff; border: 1px solid var(--border); border-radius: 16px;
+      padding: 16px 18px; margin-bottom: 16px; box-shadow: 0 2px 10px rgba(194,24,91,.04);
+    }
+    .section-title { display: flex; gap: 8px; margin: 0 0 10px; font-size: 15px; font-weight: 800; color: var(--primary-dark); }
+    .section-title .emoji { font-size: 16px; }
+    .card p { margin: 0 0 10px; }
+    .card p:last-child { margin-bottom: 0; }
+    strong.lead { color: var(--primary-dark); }
+
+    ul.content-list { margin: 0 0 10px; padding: 0; list-style: none; }
+    ul.content-list li { position: relative; padding-left: 18px; margin-bottom: 8px; }
+    ul.content-list li::before {
+      content: ''; position: absolute; left: 2px; top: 10px; width: 6px; height: 6px;
+      border-radius: 50%; background: var(--primary);
+    }
+
+    .step { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 10px; }
+    .step .num {
+      flex: none; width: 22px; height: 22px; border-radius: 50%; background: var(--primary);
+      color: #fff; font-size: 12px; font-weight: 800; display: flex; align-items: center; justify-content: center;
+    }
+
+    .btn {
+      display: inline-block; background: var(--primary); color: #fff; font-weight: 700;
+      padding: 12px 22px; border-radius: 12px; text-decoration: none; font-size: 14px;
+    }
+    .btn:hover { opacity: .92; }
+
+    .footer { background: var(--secondary-surface); border-radius: 16px; padding: 14px; text-align: center; font-size: 11px; color: var(--text-light); }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <header class="header">
+      <div class="header-text">
+        <h1>
+          <span class="bn">অ্যাকাউন্ট ও ডেটা মুছে ফেলুন</span>
+          <span class="en">Delete Your Account &amp; Data</span>
+        </h1>
+        <p class="subtitle">
+          <span class="bn">আমার বাবু • সর্বশেষ আপডেট: সেপ্টেম্বর ২০২৬</span>
+          <span class="en">Amar Babu • Last updated: September 2026</span>
+        </p>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" id="pill-bn" class="active">বাংলা</button>
+        <button type="button" id="pill-en">English</button>
+      </div>
+    </header>
+
+    <main>
+
+      <section class="card">
+        <h2 class="section-title"><span class="emoji">🗑️</span>
+          <span class="bn">আপনার অধিকার</span>
+          <span class="en">Your Right to Delete</span>
+        </h2>
+        <p class="bn">আমার বাবু অ্যাপের ব্যবহারকারী হিসেবে আপনি যেকোনো সময় আপনার অ্যাকাউন্ট এবং এর সাথে যুক্ত সব ডেটা (নাম, ইমেইল, নির্ধারিত তারিখ/EDD, অনুভূতির রেকর্ড, ডায়েরি ব্যাকআপ তথ্য) <strong class="lead">স্থায়ীভাবে মুছে ফেলার</strong> অধিকার রাখেন। নিচে দুইটি উপায় দেওয়া হলো।</p>
+        <p class="en">As a user of Amar Babu, you have the right to permanently delete your account and all associated data (name, email, expected delivery date/EDD, feelings records, diary backup metadata) at any time. Two ways are provided below.</p>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title"><span class="emoji">📱</span>
+          <span class="bn">উপায় ১ — অ্যাপের ভেতরে (তাৎক্ষণিক)</span>
+          <span class="en">Option 1 — Inside the App (Instant)</span>
+        </h2>
+        <div class="step"><span class="num">১</span><p class="bn">অ্যাপ খুলুন → নিচের <strong class="lead">প্রোফাইল</strong> ট্যাবে যান</p><p class="en">Open the app → go to the <strong class="lead">Profile</strong> tab</p></div>
+        <div class="step"><span class="num">২</span><p class="bn"><strong class="lead">"অ্যাকাউন্ট মুছুন"</strong> বাটনে চাপ দিন</p><p class="en">Tap the <strong class="lead">"Delete Account"</strong> button</p></div>
+        <div class="step"><span class="num">৩</span><p class="bn">নিরাপত্তার জন্য পাসওয়ার্ড দিন → নিশ্চিত করুন</p><p class="en">Enter your password for security → confirm</p></div>
+        <p class="bn">✅ অ্যাকাউন্ট মুছে ফেলার সাথে <strong class="lead">সাথেই</strong> Firebase Authentication এবং আমাদের ডাটাবেস থেকে আপনার সব ডেটা স্থায়ীভাবে মুছে যায়।</p>
+        <p class="en">✅ Your data is permanently removed from Firebase Authentication and our database <strong class="lead">immediately</strong> upon deletion.</p>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title"><span class="emoji">✉️</span>
+          <span class="en bn"></span>
+          <span class="bn">উপায় ২ — অ্যাপ ছাড়া অনুরোধ (ইমেইল)</span>
+          <span class="en">Option 2 — Request Without the App (Email)</span>
+        </h2>
+        <p class="bn">অ্যাপ ইনস্টল করা নেই বা অ্যাপে ঢুকতে পারছেন না? নিচের বাটনে চাপ দিয়ে আমাদের ইমেইল পাঠান — অ্যাকাউন্টের ইমেইল ঠিকানাটা লিখে দিন। আমরা <strong class="lead">৭ (সাত) দিনের</strong> মধ্যে ম্যানুয়ালি আপনার অ্যাকাউন্ট ও সব ডেটা মুছে ফেলব এবং কনফার্মেশন পাঠাব।</p>
+        <p class="en">Can't use the app? Tap the button below to email us — include your account's email address. We will manually delete your account and all data within <strong class="lead">7 (seven) days</strong> and send you a confirmation.</p>
+        <p style="margin-top:14px">
+          <a class="btn" href="mailto:returaj.play.dev@gmail.com?subject=Amar%20Babu%20%E2%80%94%20Account%20Deletion%20Request&body=%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%B0%20%E0%A6%85%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%9F%20%E0%A6%8F%E0%A6%AC%E0%A6%82%20%E0%A6%B8%E0%A6%AC%20%E0%A6%A1%E0%A7%87%E0%A6%9F%E0%A6%BE%20%E0%A6%AE%E0%A7%81%E0%A6%9B%E0%A7%87%20%E0%A6%AB%E0%A7%87%E0%A6%B2%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%0A%0AMy%20account%20email%3A%20"><span class="bn">📧 ইমেইল দিয়ে মুছে ফেলার অনুরোধ</span><span class="en">📧 Request Deletion by Email</span></a>
+        </p>
+        <p class="bn" style="font-size:12px;color:var(--text-secondary)">Subject ও body আগে থেকে লেখা থাকবে — শুধু নিজের ইমেইল ঠিকানা যোগ করে পাঠিয়ে দিন।</p>
+        <p class="en" style="font-size:12px;color:var(--text-secondary)">Subject and body are pre-filled — just add your account email and send.</p>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title"><span class="emoji">🔐</span>
+          <span class="bn">মুছে ফেলার পরে কী হয়?</span>
+          <span class="en">What Happens After Deletion?</span>
+        </h2>
+        <ul class="content-list">
+          <li><p class="bn">আপনার নাম, ইমেইল, EDD ও অনুভূতির সব রেকর্ড আমাদের সার্ভার থেকে মুছে যায় — পুনরুদ্ধার সম্ভব নয়।</p>
+              <p class="en">Your name, email, EDD and all feelings records are removed from our servers — recovery is not possible.</p></li>
+          <li><p class="bn">ডিভাইসে সংরক্ষিত লোকাল ডেটা (ডায়েরি ইত্যাদি) অ্যাপ আনইনস্টল করলেই মুছে যায়।</p>
+              <p class="en">Local on-device data (diary etc.) is removed when you uninstall the app.</p></li>
+          <li><p class="bn">বিস্তারিত: আমাদের <a href="https://reproduct-raj.github.io/privacy/amar-babu.html">গোপনীয়তা নীতি / Privacy Policy</a> দেখুন।</p>
+              <p class="en">See our <a href="https://reproduct-raj.github.io/privacy/amar-babu.html">Privacy Policy</a> for details.</p></li>
+        </ul>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <span class="bn">© আমার বাবু — সর্বস্বত্ব সংরক্ষিত</span>
+      <span class="en">© Amar Babu (My Baby) — All rights reserved</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+      var LS_KEY = 'amar_babu_del_lang';
+      var pillBn = document.getElementById('pill-bn');
+      var pillEn = document.getElementById('pill-en');
+      function setLang(lang) {
+        document.documentElement.setAttribute('data-lang', lang);
+        document.documentElement.setAttribute('lang', lang);
+        pillBn.classList.toggle('active', lang === 'bn');
+        pillEn.classList.toggle('active', lang === 'en');
+        try { localStorage.setItem(LS_KEY, lang); } catch (e) {}
+      }
+      pillBn.addEventListener('click', function () { setLang('bn'); });
+      pillEn.addEventListener('click', function () { setLang('en'); });
+      var urlLang = null;
+      try { urlLang = new URLSearchParams(window.location.search).get('lang'); } catch (e) {}
+      var saved = null;
+      try { saved = localStorage.getItem(LS_KEY); } catch (e) {}
+      var lang = 'bn';
+      if (urlLang === 'bn' || urlLang === 'en') lang = urlLang;
+      else if (saved === 'bn' || saved === 'en') lang = saved;
+      setLang(lang);
+    })();
+  </script>
+</body>
+</html>

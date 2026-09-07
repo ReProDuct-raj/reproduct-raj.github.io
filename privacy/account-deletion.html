@@ -138,6 +138,50 @@
         </p>
         <p class="bn" style="font-size:12px;color:var(--text-secondary)">Subject ও body আগে থেকে লেখা থাকবে — শুধু নিজের ইমেইল ঠিকানা যোগ করে পাঠিয়ে দিন।</p>
         <p class="en" style="font-size:12px;color:var(--text-secondary)">Subject and body are pre-filled — just add your account email and send.</p>
+
+        <div style="margin-top:16px; padding:12px 14px; background:var(--primary-surface); border:1px solid var(--border); border-radius:12px;">
+          <p class="bn" style="margin:0 0 8px; font-weight:700; font-size:12px;">বাটন কাজ না করলে? ইমেইল ঠিকানাটি কপি করে নিজের Gmail/মেইল অ্যাপ থেকে পাঠান:</p>
+          <p class="en" style="margin:0 0 8px; font-weight:700; font-size:12px;">Button not working? Copy the address and send from your Gmail/mail app:</p>
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <code id="delEmail" style="flex:1 1 auto; background:#fff; border:1px solid var(--border); border-radius:8px; padding:8px 10px; font-size:13px; word-break:break-all;">returaj.play.dev@gmail.com</code>
+            <button type="button" id="copyEmail" style="flex:none; border:none; cursor:pointer; background:var(--primary); color:#fff; font-family:inherit; font-weight:700; font-size:12px; padding:9px 14px; border-radius:8px;">
+              <span class="bn">📋 কপি</span><span class="en">📋 Copy</span>
+            </button>
+          </div>
+          <p id="copiedMsg" style="display:none; margin:8px 0 0; font-size:11px; color:var(--primary); font-weight:700;">
+            <span class="bn">✅ কপি হয়েছে!</span><span class="en">✅ Copied!</span>
+          </p>
+        </div>
+
+        <script>
+          (function () {
+            var btn = document.getElementById('copyEmail');
+            var msg = document.getElementById('copiedMsg');
+            function fallbackCopy(text) {
+              var ta = document.createElement('textarea');
+              ta.value = text;
+              ta.style.position = 'fixed';
+              ta.style.opacity = '0';
+              document.body.appendChild(ta);
+              ta.select();
+              try { document.execCommand('copy'); } catch (e) {}
+              document.body.removeChild(ta);
+            }
+            btn.addEventListener('click', function () {
+              var text = document.getElementById('delEmail').textContent.trim();
+              function done() {
+                msg.style.display = 'block';
+                setTimeout(function () { msg.style.display = 'none'; }, 1800);
+              }
+              if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+              } else {
+                fallbackCopy(text);
+                done();
+              }
+            });
+          })();
+        </script>
       </section>
 
       <section class="card">

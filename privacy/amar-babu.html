@@ -263,8 +263,8 @@
           <span class="en">Privacy Policy</span>
         </h1>
         <p class="subtitle">
-          <span class="bn">আমার বাবু • সর্বশেষ আপডেট: সেপ্টেম্বর ২০২৬</span>
-          <span class="en">Amar Babu • Last updated: September 2026</span>
+          <span class="bn">আমার বাবু • সর্বশেষ আপডেট: নভেম্বর ২০২৬</span>
+          <span class="en">Amar Babu • Last updated: November 2026</span>
         </p>
       </div>
       <div class="lang-toggle" role="group" aria-label="Language">
@@ -315,8 +315,20 @@
             <p class="en"><strong class="lead">Date-related data (Expected Delivery Date — EDD):</strong> To power the app's core feature, we take your expected delivery date (EDD) as input. Using only this date, the app's backend calculates your current pregnancy week (simple date math).</p>
           </li>
           <li>
-            <p class="bn"><strong class="lead">ব্যবহারকারীর অনুভূতি ও ডায়েরি ডেটা (Feelings &amp; Diary Logs):</strong> আপনার প্রতিদিনের মেমোরি ডায়েরি এবং অনুভূতির ইমোজি লগসমূহ আপনার ডিভাইসের লোকাল ডাটাবেজে এবং আমাদের সুরক্ষিত ক্লাউড ডাটাবেজে (Firebase) সংরক্ষিত হয়।</p>
-            <p class="en"><strong class="lead">Feelings &amp; Diary Logs:</strong> Your daily memory diary entries and feeling emoji logs are stored in your device's local database and in our secure cloud database (Firebase).</p>
+            <p class="bn"><strong class="lead">ব্যবহারকারীর অনুভূতি ও ডায়েরি ডেটা (Feelings &amp; Diary Logs):</strong> আপনার প্রতিদিনের মেমোরি ডায়েরি, মাইলস্টোন নোট এবং অনুভূতির লগসমূহ আপনার ডিভাইসের লোকাল ডাটাবেজে সংরক্ষিত হয়। আপনি ব্যাকআপ ফিচার ব্যবহার করলে এগুলো আপনার নিজের তৈরি ব্যাকআপ ফাইলে যুক্ত হয়, যা সংরক্ষণ ও শেয়ারের নিয়ন্ত্রণ আপনার হাতে।</p>
+            <p class="en"><strong class="lead">Feelings &amp; Diary Logs:</strong> Your daily memory diary entries, milestone notes and mood logs are stored in your device's local database. If you use the backup feature, they are included in a backup file that you create yourself — you control where it is saved and who it is shared with.</p>
+          </li>
+          <li>
+            <p class="bn"><strong class="lead">বাবুর নড়াচড়া গণনার লগ (Baby Movement Counter):</strong> আপনি নিজে অ্যাপে যে নড়াচড়ার গণনা ও সময় যোগ করেন তা শুধু আপনার ডিভাইসের লোকাল ডাটাবেজে (এবং আপনার তৈরি ব্যাকআপ ফাইলে) থাকে। আমরা এটি আমাদের সার্ভারে পাঠাই না, কোনো বিশ্লেষণ বা সতর্কবার্তা তৈরি করি না। এটি একটি ব্যক্তিগত লগ মাত্র।</p>
+            <p class="en"><strong class="lead">Baby Movement Counter:</strong> The movement counts and times that you add yourself are kept only in your device's local database (and in a backup file you create). We do not send them to our servers and we do not analyse them or raise alerts. It is a personal log only.</p>
+          </li>
+          <li>
+            <p class="bn"><strong class="lead">মতামত (Feedback):</strong> আপনি অ্যাপ থেকে মতামত পাঠালে আপনার লেখা বার্তা, অ্যাকাউন্ট আইডি (UID), অ্যাপ সংস্করণ, প্ল্যাটফর্ম ও ভাষা আমাদের Firebase ডাটাবেজে সংরক্ষিত হয়। এটি সম্পূর্ণ ঐচ্ছিক।</p>
+            <p class="en"><strong class="lead">Feedback:</strong> If you send feedback from the app, your message, account ID (UID), app version, platform and language are stored in our Firebase database. This is entirely optional.</p>
+          </li>
+          <li>
+            <p class="bn"><strong class="lead">ভয়েস টাইপিং (মাইক্রোফোন):</strong> স্মৃতির ডায়েরিতে "বলে লিখুন" বাটনে চাপ দিলে আপনার ফোনের স্পিচ-রিকগনিশন সেবা (সাধারণত Google-এর) আপনার কথা লেখায় রূপান্তর করে। অ্যাপ নিজে কোনো অডিও রেকর্ড বা সংরক্ষণ করে না এবং আমাদের সার্ভারে পাঠায় না।</p>
+            <p class="en"><strong class="lead">Voice typing (microphone):</strong> When you tap the "speak to write" button in the memory diary, your phone's speech-recognition service (usually Google's) turns your speech into text. The app itself does not record or store any audio and does not send it to our servers.</p>
           </li>
         </ul>
       </section>
@@ -344,8 +356,12 @@
             <p class="en">Ensuring account authentication (Firebase Auth) and data backup.</p>
           </li>
           <li>
-            <p class="bn"><strong class="lead">আমরা কোনো ধরনের</strong> চিকিৎসা সংক্রান্ত ট্র্যাকিং, ভাইটাল সাইন মনিটরিং (যেমন ব্লাড প্রেশার বা হার্ট রেট) বা ক্লিনিক্যাল ডেটা সংগ্রহ করি না।</p>
-            <p class="en">We do <strong class="lead">not</strong> collect any kind of health-related tracking, vital-sign monitoring (such as blood pressure or heart rate), or clinical data.</p>
+            <p class="bn">আপনার নিজের যোগ করা নড়াচড়া গণনা, অনুভূতি ও ডায়েরি আপনার নিজের স্ক্রিনে দেখানো ও আপনার ব্যাকআপ তৈরির কাজে ব্যবহার করা।</p>
+            <p class="en">Showing the movement counts, feelings and diary entries that you added yourself on your own screen, and creating your backup.</p>
+          </li>
+          <li>
+            <p class="bn"><strong class="lead">আমরা কোনো ধরনের</strong> ভাইটাল সাইন মনিটরিং (যেমন ব্লাড প্রেশার বা হার্ট রেট), ক্লিনিক্যাল বা ল্যাব রিপোর্ট, বা অন্য কোনো চিকিৎসা-সংক্রান্ত রেকর্ড সংগ্রহ করি না। অ্যাপ আপনার দেওয়া কোনো সংখ্যার ভিত্তিতে কোনো রোগ নির্ণয় বা সতর্কবার্তা দেয় না।</p>
+            <p class="en">We do <strong class="lead">not</strong> collect vital-sign monitoring (such as blood pressure or heart rate), clinical or lab reports, or any other medical records. The app does not diagnose anything or raise alerts based on numbers you enter.</p>
           </li>
         </ul>
       </section>
@@ -368,15 +384,54 @@
             <p class="bn"><strong class="lead">Google AdMob:</strong> অ্যাপ পরিচালন খরচ নির্বাহের জন্য অ্যাপে বিজ্ঞাপন প্রদর্শনে গুগল এডমব ব্যবহার করা হতে পারে। এডমব শুধুমাত্র গুগলের নিজস্ব পলিসি অনুযায়ী সাধারণ বিজ্ঞাপন আইডি স্ক্যান করতে পারে।</p>
             <p class="en"><strong class="lead">Google AdMob:</strong> To cover the app's operating costs, Google AdMob may be used to display ads in the app. AdMob can only scan the standard advertising ID, in line with Google's own policies.</p>
           </li>
+          <li>
+            <p class="bn"><strong class="lead">বিজ্ঞাপনের সম্মতি (Google UMP):</strong> প্রযোজ্য ক্ষেত্রে বিজ্ঞাপন দেখানোর আগে Google-এর সম্মতি ফর্ম (User Messaging Platform) দেখানো হয়; আপনি আপনার পছন্দ জানাতে পারেন।</p>
+            <p class="en"><strong class="lead">Ad consent (Google UMP):</strong> Where required, Google's consent form (User Messaging Platform) is shown before ads, so you can choose your preference.</p>
+          </li>
+          <li>
+            <p class="bn"><strong class="lead">অডিও ও গল্পের ফাইল হোস্টিং (Cloudflare R2):</strong> বাবুর গল্পের অডিও, কুইক-টক ও রাতের শব্দের ফাইল ইন্টারনেট থেকে ডাউনলোড হয়। ডাউনলোডের সময় যেকোনো ওয়েব অনুরোধের মতো আপনার আইপি অ্যাড্রেস হোস্টিং সেবার কাছে পৌঁছায়; আমরা এর সাথে আপনার নাম বা ডায়েরি পাঠাই না।</p>
+            <p class="en"><strong class="lead">Audio &amp; story file hosting (Cloudflare R2):</strong> Baby story audio, quick-talk and night-sound files are downloaded from the internet. As with any web request, your IP address reaches the hosting service during the download; we do not send your name or diary with it.</p>
+          </li>
+          <li>
+            <p class="bn"><strong class="lead">Google স্পিচ সেবা:</strong> ভয়েস টাইপিং ব্যবহার করলে আপনার ফোনের স্পিচ-রিকগনিশন সেবা (সাধারণত Google) নিজস্ব নীতি অনুযায়ী অডিও প্রক্রিয়া করে; এটি আমাদের অ্যাপের বাইরের একটি সেবা।</p>
+            <p class="en"><strong class="lead">Google speech service:</strong> When you use voice typing, your phone's speech-recognition service (usually Google) processes the audio under its own policy; it is a service outside our app.</p>
+          </li>
         </ul>
       </section>
 
-      <!-- ── 4. Crash & Error Reporting (Firebase Crashlytics) ─────────────── -->
+      <!-- ── 4. Permissions ────────────────────────────────────────────────── -->
+      <section class="card">
+        <h2 class="section-title">
+          <span class="emoji">🔑</span>
+          <span class="bn">৪. অ্যাপের অনুমতিসমূহ (App Permissions)</span>
+          <span class="en">4. App Permissions</span>
+        </h2>
+        <ul class="content-list">
+          <li>
+            <p class="bn"><strong class="lead">মাইক্রোফোন:</strong> শুধু আপনি "বলে লিখুন" বাটনে চাপ দিলে এবং যতক্ষণ চালু রাখেন ততক্ষণ। ব্যাকগ্রাউন্ডে কখনো রেকর্ড হয় না। অনুমতি না দিলেও বাকি অ্যাপ স্বাভাবিক চলে।</p>
+            <p class="en"><strong class="lead">Microphone:</strong> Only when you tap the "speak to write" button, and only while you keep it on. Nothing is ever recorded in the background. If you do not allow it, the rest of the app works normally.</p>
+          </li>
+          <li>
+            <p class="bn"><strong class="lead">নোটিফিকেশন:</strong> সাপ্তাহিক বাবুর গল্প ও দৈনিক বার্তার লোকাল রিমাইন্ডার দেখাতে। এগুলো আপনার ফোনেই তৈরি হয়।</p>
+            <p class="en"><strong class="lead">Notifications:</strong> To show local reminders for the weekly baby story and daily message. They are created on your phone itself.</p>
+          </li>
+          <li>
+            <p class="bn"><strong class="lead">ব্যাকগ্রাউন্ড অডিও (ফোরগ্রাউন্ড সার্ভিস):</strong> রাতের শব্দ চালানোর সময় স্ক্রিন বন্ধ থাকলেও শব্দ চলতে দিতে। এটি শুধু আপনি শব্দ চালু করলে সক্রিয় থাকে।</p>
+            <p class="en"><strong class="lead">Background audio (foreground service):</strong> To keep night sounds playing while the screen is off. It is active only when you start a sound.</p>
+          </li>
+          <li>
+            <p class="bn"><strong class="lead">ইন্টারনেট ও ভাইব্রেশন:</strong> লগইন, অডিও ডাউনলোড ও বিজ্ঞাপনের জন্য ইন্টারনেট; স্পর্শের অনুভূতির জন্য ভাইব্রেশন।</p>
+            <p class="en"><strong class="lead">Internet &amp; vibration:</strong> Internet for sign-in, audio downloads and ads; vibration for touch feedback.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ── 5. Crash & Error Reporting (Firebase Crashlytics) ─────────────── -->
       <section class="card">
         <h2 class="section-title">
           <span class="emoji">🛠️</span>
-          <span class="bn">৪. ক্র্যাশ ও এরর রিপোর্টিং (Firebase Crashlytics)</span>
-          <span class="en">4. Crash &amp; Error Reporting (Firebase Crashlytics)</span>
+          <span class="bn">৫. ক্র্যাশ ও এরর রিপোর্টিং (Firebase Crashlytics)</span>
+          <span class="en">5. Crash &amp; Error Reporting (Firebase Crashlytics)</span>
         </h2>
         <p class="bn">অ্যাপের স্থায়িত্ব উন্নত করতে এবং বাগ ঠিক করতে আমরা Google Firebase Crashlytics ব্যবহার করি। অ্যাপটি ক্র্যাশ করলে বা কোনো গুরুতর এরর ঘটলে, Crashlytics স্বয়ংক্রিয়ভাবে একটি বেনামি (anonymous) এবং ব্যক্তিগত নয় এমন ক্র্যাশ রিপোর্ট সংগ্রহ করে।</p>
         <p class="en">To improve app stability and fix bugs, we use Google Firebase Crashlytics. When the app crashes or encounters a serious error, Crashlytics automatically collects an anonymous, non-personal crash report.</p>
@@ -400,8 +455,8 @@
       <section class="card">
         <h2 class="section-title">
           <span class="emoji">🔐</span>
-          <span class="bn">৫. ডেটা এনক্রিপশন এবং সুরক্ষা (Data Security)</span>
-          <span class="en">5. Data Encryption &amp; Security</span>
+          <span class="bn">৬. ডেটা এনক্রিপশন এবং সুরক্ষা (Data Security)</span>
+          <span class="en">6. Data Encryption &amp; Security</span>
         </h2>
         <p class="bn">আপনার সমস্ত ডেটা ইন্টারনেটের মাধ্যমে স্থানান্তরের সময় স্বয়ংক্রিয়ভাবে এনক্রিপ্টেড (Encrypted in transit) অবস্থায় যাতায়াত করে। আমরা ফায়ারবেসের স্ট্যান্ডার্ড সিকিউরিটি প্রোটোকল মেনে চলি যাতে আপনার ব্যক্তিগত তথ্য সম্পূর্ণ সুরক্ষিত থাকে।</p>
         <p class="en">All of your data is automatically encrypted while traveling over the internet (encrypted in transit). We follow Firebase's standard security protocols so that your personal information stays completely safe.</p>
@@ -411,8 +466,8 @@
       <section class="card">
         <h2 class="section-title">
           <span class="emoji">🗑️</span>
-          <span class="bn">৬. অ্যাকাউন্ট এবং ডেটা মুছে ফেলার অধিকার (Account &amp; Data Deletion)</span>
-          <span class="en">6. Account &amp; Data Deletion Rights</span>
+          <span class="bn">৭. অ্যাকাউন্ট এবং ডেটা মুছে ফেলার অধিকার (Account &amp; Data Deletion)</span>
+          <span class="en">7. Account &amp; Data Deletion Rights</span>
         </h2>
         <p class="bn">গুগল প্লে স্টোরের পলিসি অনুযায়ী আমাদের অ্যাপে ব্যবহারকারীকে তার ডেটা সম্পূর্ণ মুছে ফেলার নিয়ন্ত্রণ দেওয়া হয়েছে:</p>
         <p class="en">In line with the Google Play Store policy, our app gives you full control over permanently deleting your data:</p>
@@ -422,8 +477,8 @@
             <p class="en">You can delete your account at any time by going to the <strong class="lead">Profile</strong> section of the app and tapping the <strong class="lead">"Delete Account"</strong> button.</p>
           </li>
           <li>
-            <p class="bn">অ্যাকাউন্ট ডিলিট করার সাথে সাথে ফায়ারবেস অথেন্টিকেশন এবং আমাদের ডাটাবেজ থেকে আপনার নাম, ইমেইল, ইডিডি (EDD) এবং অনুভূতির সমস্ত রেকর্ড চিরতরে এবং স্থায়ীভাবে মুছে ফেলা (Instant Data Deletion) হবে।</p>
-            <p class="en">As soon as your account is deleted, your name, email, EDD and all feelings records are permanently and instantly removed from Firebase Authentication and our database (instant data deletion).</p>
+            <p class="bn">অ্যাকাউন্ট ডিলিট করার সাথে সাথে ফায়ারবেস অথেন্টিকেশন এবং আমাদের ডাটাবেজ থেকে আপনার নাম, ইমেইল, ইডিডি (EDD), অনুভূতি, ডায়েরি, মাইলস্টোন এবং নড়াচড়া গণনার সমস্ত রেকর্ড চিরতরে এবং স্থায়ীভাবে মুছে ফেলা (Instant Data Deletion) হবে। আপনার নিজের তৈরি ব্যাকআপ ফাইল আপনার ফোনে থাকে — সেটি আপনি নিজে মুছবেন।</p>
+            <p class="en">As soon as your account is deleted, your name, email, EDD, feelings, diary, milestones and movement-count records are permanently and instantly removed from Firebase Authentication, our database and your device (instant data deletion). A backup file you created yourself stays on your phone — you delete that one yourself.</p>
           </li>
           <li>
             <p class="bn">অ্যাপ ব্যবহার করতে না পারলে <a href="https://reproduct-raj.github.io/privacy/account-deletion.html"><strong class="lead">অ্যাকাউন্ট মুছে ফেলার ওয়েব পেজ</strong></a>-এ গিয়ে ইমেইলের মাধ্যমেও ডিলিট অনুরোধ করতে পারেন (৭ দিনের মধ্যে প্রক্রিয়াকৃত)।</p>
@@ -436,20 +491,20 @@
       <section class="card highlight">
         <h2 class="section-title">
           <span class="emoji">⚠️</span>
-          <span class="bn">৭. কোনো মেডিকেল ওয়ারেন্টি নেই (Medical Disclaimer)</span>
-          <span class="en">7. No Medical Warranty (Medical Disclaimer)</span>
+          <span class="bn">৮. কোনো মেডিকেল ওয়ারেন্টি নেই (Medical Disclaimer)</span>
+          <span class="en">8. No Medical Warranty (Medical Disclaimer)</span>
         </h2>
-        <p class="bn">এই অ্যাপের সব উপাদান — দৈনিক বাবুর বার্তা, সাপ্তাহিক বেবি স্টোরি, ফলের সাইজের তথ্য, অনুভূতির গাইড এবং মাইলস্টোন নোট — শুধুমাত্র সাধারণ সচেতনতা ও বিনোদনের জন্য প্রদান করা হয়েছে।</p>
-        <p class="en">All content in this app — daily baby messages, weekly baby stories, fruit-size information, feelings guides, and milestone notes — is provided for general awareness and entertainment only.</p>
+        <p class="bn">এই অ্যাপের সব উপাদান — দৈনিক বাবুর বার্তা, সাপ্তাহিক বেবি স্টোরি, ফলের সাইজের তথ্য, অনুভূতির গাইড, মাইলস্টোন নোট, গর্ভাবস্থার সাধারণ পরীক্ষার তালিকা, ঘুমের টিপস ও রাতের শব্দ — শুধুমাত্র সাধারণ সচেতনতা ও শিক্ষামূলক তথ্যের জন্য প্রদান করা হয়েছে। নড়াচড়া গণনা একটি ব্যক্তিগত লগ মাত্র, কোনো পর্যবেক্ষণ বা সতর্কবার্তা ব্যবস্থা নয়।</p>
+        <p class="en">All content in this app — daily baby messages, weekly baby stories, fruit-size information, feelings guides, milestone notes, general checkup lists, sleep tips and night sounds — is provided for general awareness and educational information only. The movement count is a personal log, not a monitoring or alert system.</p>
         <p class="bn">এটি কোনো পেশাদার চিকিৎসা পরামর্শ, রোগ নির্ণয় বা চিকিৎসার বিকল্প নয়। গর্ভাবস্থা বা স্বাস্থ্য সংক্রান্ত যেকোনো বিষয়ে সর্বদা একজন যোগ্য চিকিৎসকের পরামর্শ নিন।</p>
         <p class="en">It is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified doctor about any matter related to pregnancy or health.</p>
       </section>
 
-      <!-- ── 8. Contact Us ────────────────────────────────────────────────── -->
+      <!-- ── 9. Contact Us ────────────────────────────────────────────────── -->
       <section class="card">
         <h2 class="section-title">
           <span class="emoji">📧</span>
-          <span class="bn">৮. আমাদের সাথে যোগাযোগ (Contact Us)</span>
+          <span class="bn">৯. আমাদের সাথে যোগাযোগ (Contact Us)</span>
           <span class="en">8. Contact Us</span>
         </h2>
         <p class="bn">এই গোপনীয়তা নীতি বা অ্যাপ সম্পর্কে যেকোনো জিজ্ঞাসা বা সহায়তার জন্য সরাসরি ডেভেলপারের সাথে যোগাযোগ করতে পারেন:</p>
@@ -480,6 +535,9 @@
         <span aria-hidden="true">&lt;/&gt;</span>
         <span class="bn">ডেভেলপার: Returaj Proshad Shornocar (Software Engineer)</span>
         <span class="en">Developer: Returaj Proshad Shornocar (Software Engineer)</span>
+      </div>
+      <div class="copyright">
+        <a class="mail" href="https://reproduct-raj.github.io/toc/terms-of-use.html"><span class="bn">ব্যবহারের শর্তাবলী</span><span class="en">Terms of Use</span></a>
       </div>
       <div class="copyright">
         <span class="bn">© আমার বাবু — সর্বস্বত্ব সংরক্ষিত</span>

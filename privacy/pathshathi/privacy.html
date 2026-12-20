@@ -12,14 +12,25 @@
   h1, h2, h3 { color: var(--accent); line-height: 1.35; }
   h2 { margin-top: 48px; border-bottom: 2px solid var(--accent); padding-bottom: 4px; }
   a { color: var(--accent); overflow-wrap: anywhere; }
+  .lang { display: flex; gap: 8px; margin: 16px 0 0; }
+  .lang button { font: inherit; min-height: 44px; padding: 0 20px; border-radius: 22px; cursor: pointer;
+                 border: 2px solid var(--accent); background: transparent; color: var(--accent); }
+  .lang button[aria-pressed="true"] { background: var(--accent); color: Canvas; font-weight: 700; }
+  .js section[hidden] { display: none; }
+  .js section h2 { display: none; }
 </style>
 </head>
 <body>
+<script>document.body.classList.add("js")</script>
 
 <h1>পথসাথী (PathSathi) — Privacy Policy</h1>
 <p>Developer: Kyvorum Labs · Package: <code>com.kyvorumlabs.pathsathi</code><br>
 Effective date: 15 December 2026<br>
-<a href="#bn">বাংলা</a> · <a href="#en">English</a></p>
+</p>
+<div class="lang" role="group" aria-label="Language / ভাষা">
+  <button type="button" id="btn-bn" aria-pressed="true">বাংলা</button>
+  <button type="button" id="btn-en" aria-pressed="false">English</button>
+</div>
 
 <section id="bn" lang="bn">
 <h2>বাংলা</h2>
@@ -47,7 +58,7 @@ Effective date: 15 December 2026<br>
 <p>ফোনের তথ্য থাকে যতদিন না আপনি অ্যাপের স্টোরেজ মুছেন বা অ্যাপটি আনইনস্টল করেন। ফোনে ব্যাকআপ চালু থাকলে অ্যান্ড্রয়েড এই তথ্য আপনার নিজের ব্যাকআপে রাখতে পারে। তৃতীয় পক্ষের কাছে থাকা তথ্য তাদের নিজস্ব নীতি অনুযায়ী রাখা হয়।</p>
 
 <h3>শিশু</h3>
-<p>অ্যাপটি ১৮ বছর বা তার বেশি বয়সীদের জন্য। আমরা জেনেশুনে শিশুদের তথ্য সংগ্রহ করি না।</p>
+<p>অ্যাপটি শিশুদের জন্য তৈরি নয়। আমরা জেনেশুনে শিশুদের তথ্য সংগ্রহ করি না।</p>
 
 <h3>বাইরের লিংক</h3>
 <p>কোনো লিংক বা হেল্পলাইনে চাপ দিলে ব্রাউজার, ফোন বা অন্য অ্যাপ খোলে। সেখানে তাদের নিজস্ব নীতি প্রযোজ্য।</p>
@@ -85,7 +96,7 @@ Effective date: 15 December 2026<br>
 <p>Data on your phone stays until you clear the app's storage or uninstall the app. If phone backup is on, Android may include this data in your own backup. Data held by the third parties above is kept according to their policies.</p>
 
 <h3>Children</h3>
-<p>The app is intended for people aged 18 and over. We do not knowingly collect data from children.</p>
+<p>The app is not directed at children. We do not knowingly collect data from children.</p>
 
 <h3>Outside links</h3>
 <p>Tapping a link or helpline opens your browser, phone or another app, where their own policies apply.</p>
@@ -97,5 +108,26 @@ Effective date: 15 December 2026<br>
 <p><a href="mailto:returaj.play.dev@gmail.com">returaj.play.dev@gmail.com</a></p>
 </section>
 
+<script>
+(function () {
+  var bn = document.getElementById("bn"), en = document.getElementById("en");
+  var bBn = document.getElementById("btn-bn"), bEn = document.getElementById("btn-en");
+  function show(lang) {
+    var isEn = lang === "en";
+    bn.hidden = isEn; en.hidden = !isEn;
+    bBn.setAttribute("aria-pressed", String(!isEn));
+    bEn.setAttribute("aria-pressed", String(isEn));
+    document.documentElement.lang = isEn ? "en" : "bn";
+    try { localStorage.setItem("policyLang", lang); } catch (e) {}
+  }
+  var start = /[?&]lang=en/.test(location.search) ? "en" : "bn";
+  if (!/[?&]lang=/.test(location.search)) {
+    try { if (localStorage.getItem("policyLang") === "en") start = "en"; } catch (e) {}
+  }
+  bBn.onclick = function () { show("bn"); };
+  bEn.onclick = function () { show("en"); };
+  show(start);
+})();
+</script>
 </body>
 </html>
